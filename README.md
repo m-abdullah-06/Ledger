@@ -1,6 +1,6 @@
 # 💰 Ledger - Manage Your Finances. Your Way.
 
-A fully client-side, serverless expense tracker built with React + Vite + Tailwind CSS, powered by a Puter.js-compatible state management system backed by localStorage.
+A fully client-side, serverless expense tracker built with React + Vite + Tailwind CSS, powered by a Puter.js-compatible state management system backed by Puter KV.
 
 ## ✨ Features
 
